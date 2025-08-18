@@ -26,4 +26,4 @@ jobs:
           port: ${{ secrets.SSH_PORT }}      
           script: |
             set -e
-            bash ${{ secrets.DEPLOY_SCRIPT }}  # 例如 /opt/app/deploy.sh
+            bash ${{ secrets.DEPLOY_SCRIPT }}
